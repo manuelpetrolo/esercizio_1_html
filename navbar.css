@@ -1,0 +1,37 @@
+p {
+    margin-bottom: 300px;
+}
+h1 { display: none;
+      
+}
+body {
+    margin: 0px;
+    padding: 0px;
+  
+}
+
+.navbar-list {
+    background: linear-gradient(120deg, darkblue, green);
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+    margin-top: 0px;
+}
+
+a.navbar-item {
+    display: inline-flex;
+    padding: 5px 115px;
+    text-decoration: none;
+    margin: 0px 10px;
+    background-color: white;
+    border-radius: 5px;
+    color: black;
+    transition: .2s;
+    transform: scale(1);
+}
+
+
+a.navbar-item:hover  {
+    transform: scale(1.1);
+}

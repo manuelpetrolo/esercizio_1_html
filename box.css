@@ -1,0 +1,9 @@
+.btn-custom {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: linear-gradient(white,white) padding-box, linear-gradient(120deg, blue, cyan) border-box;
+    color: black;
+    font-weight: 900;
+    border: 4px solid transparent;
+    
+}

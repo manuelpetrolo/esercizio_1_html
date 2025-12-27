@@ -1,0 +1,50 @@
+body {
+    background-color: #10ff00;
+}
+
+.sx {
+    width: 700px;
+    background-color: #100000;
+}
+
+.centro {
+    width: 700px;
+    background-color: #100000;
+
+}
+
+.dx {
+    width: 700px;
+    background-color: #100000;
+}
+
+div.centro {
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul.navbar-o {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    list-style: none;
+
+}
+
+.navbar-o {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+a.pulsanti {
+    padding: 0 40px;
+    background-color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: left;
+}
